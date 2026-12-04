@@ -5,13 +5,13 @@ Snd_NewSpecialS_Header:
 	smpsHeaderTempo     $01, $33
 
 	smpsHeaderDAC       Snd_NewSpecialS_DAC
-	smpsHeaderFM        Snd_NewSpecialS_FM1,	$00, $0C
-	smpsHeaderFM        Snd_NewSpecialS_FM2,	$00, $06
-	smpsHeaderFM        Snd_NewSpecialS_FM3,	$00, $04
-	smpsHeaderFM        Snd_NewSpecialS_FM4,	$00, $04
-	smpsHeaderFM        Snd_NewSpecialS_FM5,	$00, $13
-	smpsHeaderPSG       Snd_NewSpecialS_PSG1,	$F4, $01, $00, sTone_0A
-	smpsHeaderPSG       Snd_NewSpecialS_PSG2,	$F4, $01, $00, sTone_0A
+	smpsHeaderFM        Snd_NewSpecialS_FM1,	$00, $0A
+	smpsHeaderFM        Snd_NewSpecialS_FM2,	$00, $09
+	smpsHeaderFM        Snd_NewSpecialS_FM3,	$00, $06
+	smpsHeaderFM        Snd_NewSpecialS_FM4,	$00, $06
+	smpsHeaderFM        Snd_NewSpecialS_FM5,	$00, $0F
+	smpsHeaderPSG       Snd_NewSpecialS_PSG1,	$F4, $02, $00, sTone_0A
+	smpsHeaderPSG       Snd_NewSpecialS_PSG2,	$F4, $02, $00, sTone_0A
 	smpsHeaderPSG       Snd_NewSpecialS_PSG3,	$0C, $FF, $00, sTone_0A
 
 ; FM5 Data
@@ -27,14 +27,14 @@ Snd_NewSpecialS_FM1:
 	smpsAlterNote       $FE
 
 Snd_NewSpecialS_Jump00:
-	smpsAlterVol        $04
+	;smpsAlterVol        $04
 	smpsSetvoice        $03
 	dc.b	nRst, $08, nRst, $04, nRst, nRst, nRst, $0C, nRst, $04, nRst, $08
 	dc.b	nRst, $04, nG4, $08, nE4, $04, nG5, $08, nFs4, $16, smpsNoAttack, nE4
 	dc.b	$06
 	smpsAlterPitch      $F4
 	smpsSetvoice        $04
-	smpsAlterVol        $FC
+	;smpsAlterVol        $FC
 
 Snd_NewSpecialS_Loop06:
 	dc.b	nG5, $08, nRst, $04, nA5, $08, nRst, $04, nB5, $08, nRst, $04
@@ -649,7 +649,7 @@ Snd_NewSpecialS_Voices:
 	smpsVcDecayRate2    $03, $05, $03, $05
 	smpsVcDecayLevel    $02, $02, $02, $03
 	smpsVcReleaseRate   $0C, $06, $0C, $06
-	smpsVcTotalLevel    $24, $06, $00, $0A
+	smpsVcTotalLevel    $00, $06, $00, $0A
 
 ;	Voice $04
 ;	$04
