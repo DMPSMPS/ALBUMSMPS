@@ -457,7 +457,7 @@ Snd_Title_FM5:
 	dc.b	nE3, $24, nRst, $60
 	smpsCall            Snd_Title_Call0B
 	smpsCall            Snd_Title_Call0E
-	dc.b	nD3, $30
+	dc.b	nE3, $30
 
 Snd_Title_Loop11:
 	dc.b	nRst, $0C
