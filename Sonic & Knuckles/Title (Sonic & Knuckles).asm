@@ -366,15 +366,15 @@ Snd_Title_FM4:
 	smpsCall            Snd_Title_Call0C
 	dc.b	nRst, $18
 	smpsCall            Snd_Title_Call0B
-	dc.b	nD3, $24
+	dc.b	nE3, $24
 	smpsCall            Snd_Title_Call0C
 	dc.b	nRst, $18
 	smpsCall            Snd_Title_Call0B
-	dc.b	nAb3, $24
+	dc.b	nE3, $24
 	smpsCall            Snd_Title_Call0C
 	dc.b	nRst, $18
 	smpsCall            Snd_Title_Call0B
-	dc.b	nD3, $24
+	dc.b	nE3, $24
 	smpsCall            Snd_Title_Call0C
 
 Snd_Title_Loop10:
@@ -444,17 +444,17 @@ Snd_Title_FM5:
 	smpsCall            Snd_Title_Call0E
 	dc.b	nE3, $30, nRst, $24
 	smpsCall            Snd_Title_Call0B
-	dc.b	nD3, $24, nRst, $60
+	dc.b	nE3, $24, nRst, $60
 	smpsCall            Snd_Title_Call0B
 	smpsCall            Snd_Title_Call0E
 	dc.b	nD3, $30, nRst, $24
 	smpsCall            Snd_Title_Call0B
-	dc.b	nAb3, $24, nRst, $60
+	dc.b	nE3, $24, nRst, $60
 	smpsCall            Snd_Title_Call0B
 	smpsCall            Snd_Title_Call0E
 	dc.b	nAb3, $30, nRst, $24
 	smpsCall            Snd_Title_Call0B
-	dc.b	nD3, $24, nRst, $60
+	dc.b	nE3, $24, nRst, $60
 	smpsCall            Snd_Title_Call0B
 	smpsCall            Snd_Title_Call0E
 	dc.b	nD3, $30
